@@ -389,7 +389,7 @@ const SettingsPage = () => {
               </Text>
             </Stack>
             <LinkButton
-              href="https://www.onlyoffice.com/docs-registration.aspx?referer=jira-cloud"
+              href="https://www.onlyoffice.com/signup?referer=jira-cloud"
               target="_blank"
             >
               {t("buttons.get-now.title")}

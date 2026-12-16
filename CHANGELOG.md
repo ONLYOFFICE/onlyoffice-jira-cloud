@@ -1,5 +1,9 @@
 # Change Log
 
+## [Unreleased]
+## Changed
+- settings page banner promotes ONLYOFFICE Docs Connect instead of the discontinued ONLYOFFICE Docs Cloud
+
 ## 2.2.0
 ## Fixed
 - replaced reactive session expiration handling with proactive reauthorization

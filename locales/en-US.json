@@ -117,7 +117,7 @@
     "last-updated": "{size} / Last updated: {time} by {user}"
   },
   "docs-cloud-banner": {
-    "header": "ONLYOFFICE Docs Cloud",
+    "header": "ONLYOFFICE Docs Connect",
     "description": "Easily launch the editors in the cloud without downloading and installation"
   }
 }
