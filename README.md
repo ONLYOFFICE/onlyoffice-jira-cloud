@@ -31,7 +31,7 @@ This app allows users to create and edit office files in [Jira Cloud](https://ww
 
 ## Installing ONLYOFFICE Docs
 
-To be able to work with office files within Jira Cloud, you will need an instance of [ONLYOFFICE Docs](https://www.onlyoffice.com/office-suite.aspx). You can install the self-hosted version of the editors or opt for ONLYOFFICE Docs Cloud which doesn't require downloading and installation.
+To be able to work with office files within Jira Cloud, you will need an instance of [ONLYOFFICE Docs](https://www.onlyoffice.com/office-suite.aspx). You can install the self-hosted version of the editors or opt for ONLYOFFICE Docs Connect which doesn't require downloading and installation.
 
 ### Self-hosted editors
 
@@ -43,9 +43,9 @@ To install Enterprise Edition, follow the instructions [here](https://helpcenter
 
 Community Edition vs Enterprise Edition comparison can be found [here](#onlyoffice-docs-editions).
 
-### ONLYOFFICE Docs Cloud
+### ONLYOFFICE Docs Connect
 
-To get ONLYOFFICE Docs Cloud, get started [here](https://www.onlyoffice.com/docs-registration.aspx).
+To get ONLYOFFICE Docs Connect, get started [here](https://www.onlyoffice.com/signup?referer=jira-cloud).
 
 ## App installation 📥
 
