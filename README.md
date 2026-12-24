@@ -31,13 +31,13 @@ This app allows users to create and edit office files in [Jira Cloud](https://ww
 
 ## Installing ONLYOFFICE Docs
 
-To be able to work with office files within Jira Cloud, you will need an instance of [ONLYOFFICE Docs](https://www.onlyoffice.com/office-suite.aspx). You can install the self-hosted version of the editors or opt for ONLYOFFICE Docs Connect which doesn't require downloading and installation.
+To be able to work with office files within Jira Cloud, you will need an instance of [ONLYOFFICE Docs](https://www.onlyoffice.com/docs). You can install the self-hosted version of the editors or opt for ONLYOFFICE Docs Connect which doesn't require downloading and installation.
 
 ### Self-hosted editors
 
 You can install free Community version of ONLYOFFICE Docs or scalable Enterprise Edition.
 
-To install free Community version, use [Docker](https://github.com/onlyoffice/Docker-DocumentServer) (recommended) or follow [these instructions](https://helpcenter.onlyoffice.com/docs/installation/docs-community-install-ubuntu.aspx) for Debian, Ubuntu, or derivatives.
+To install free Community version, use [Docker](https://github.com/onlyoffice/Docker-DocumentServer) (recommended) or follow [these instructions](https://helpcenter.onlyoffice.com/docs/installation/community/linux/installing/install-ubuntu) for Debian, Ubuntu, or derivatives.
 
 To install Enterprise Edition, follow the instructions [here](https://helpcenter.onlyoffice.com/docs/installation/enterprise).
 
@@ -65,13 +65,15 @@ Administrators can configure the ONLYOFFICE app via the Manage Apps section in J
 
 You can also connect to the public test server of ONLYOFFICE Docs for one month by checking the corresponding box.
 
+Please note: The integration works with Docs Connect when you specify `AuthorizationJWT` in the Authorization header field.
+
 ## App usage
 
 The Jira issue page includes an ONLYOFFICE Docs section, allowing users to create new files or edit previously uploaded ones seamlessly. If you don’t see this section, simply click the gear icon below the issue title and select ONLYOFFICE Docs to enable it.
 
 ### Creating files 📄
 
-To create a new file, click the **Create with ONLYOFFICE** button. In the pop-up window, enter a file name and choose a file format. Currently, you can create files in the following formats: DOCX, XLSX, and PPTX.
+To create a new file, click the **Create with ONLYOFFICE** button. In the pop-up window, enter a file name and choose a file format. Currently, you can create files in the following formats: DOCX, XLSX, PPTX, PDF Form.
 
 Once you click Create, the file will be generated and instantly open in a pop-up window with editing permissions. The newly created file will also be added to the Attachments section for easy access.
 
@@ -165,8 +167,8 @@ The table below will help you make the right choice.
 
 | Pricing and licensing | Community Edition | Enterprise Edition |
 | ------------- | ------------- | ------------- |
-| | [Get it now](https://www.onlyoffice.com/download-community.aspx?utm_source=github&utm_medium=cpc&utm_campaign=GitHubJiraCloud#docs-community)  | [Start Free Trial](https://www.onlyoffice.com/download.aspx?utm_source=github&utm_medium=cpc&utm_campaign=GitHubJiraCloud#docs-enterprise)  |
-| Cost  | FREE  | [Go to the pricing page](https://www.onlyoffice.com/docs-enterprise-prices.aspx?utm_source=github&utm_medium=cpc&utm_campaign=GitHubJiraCloud)  |
+| | [Get it now](https://www.onlyoffice.com/download-community?utm_source=github&utm_medium=cpc&utm_campaign=GitHubJiraCloud#docs-community)  | [Start Free Trial](https://www.onlyoffice.com/download?utm_source=github&utm_medium=cpc&utm_campaign=GitHubJiraCloud#for-enterprises)  |
+| Cost  | FREE  | [Go to the pricing page](https://www.onlyoffice.com/pricing?utm_source=github&utm_medium=cpc&utm_campaign=GitHubJiraCloud)  |
 | Simultaneous connections | up to 20 maximum  | As in chosen pricing plan |
 | Number of users | up to 20 recommended | As in chosen pricing plan |
 | License | GNU AGPL v.3 | Proprietary |
@@ -234,7 +236,7 @@ The table below will help you make the right choice.
 | Comments                        | + | + |
 | Freehand drawings               | + | + |
 | Form filling                    | + | + |
-| | [Get it now](https://www.onlyoffice.com/download-community.aspx?utm_source=github&utm_medium=cpc&utm_campaign=GitHubJiraCloud#docs-community)  | [Start Free Trial](https://www.onlyoffice.com/download.aspx?utm_source=github&utm_medium=cpc&utm_campaign=GitHubJiraCloud#docs-enterprise)  |
+| | [Get it now](https://www.onlyoffice.com/download-community?utm_source=github&utm_medium=cpc&utm_campaign=GitHubJiraCloud#docs-community)  | [Start Free Trial](https://www.onlyoffice.com/download?utm_source=github&utm_medium=cpc&utm_campaign=GitHubJiraCloud#for-enterprises)  |
 
 \* If supported by DMS.
 
