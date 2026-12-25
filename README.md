@@ -43,7 +43,7 @@ To install Enterprise Edition, follow the instructions [here](https://helpcenter
 
 Community Edition vs Enterprise Edition comparison can be found [here](#onlyoffice-docs-editions).
 
-### ONLYOFFICE Docs Connect
+### ONLYOFFICE Docs Connect (Cloud)
 
 To get ONLYOFFICE Docs Connect, get started [here](https://www.onlyoffice.com/signup?referer=jira-cloud).
 
